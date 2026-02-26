@@ -1,0 +1,59 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Android: Install Debug",
+            "type": "shell",
+            "command": "./gradlew installDebug",
+            "options": {
+                "cwd": "${workspaceFolder}/android"
+            },
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Android: Run Unit Tests",
+            "type": "shell",
+            "command": "./gradlew test",
+            "options": {
+                "cwd": "${workspaceFolder}/android"
+            },
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Android: Run Instrumented Tests",
+            "type": "shell",
+            "command": "./gradlew connectedAndroidTest",
+            "options": {
+                "cwd": "${workspaceFolder}/android"
+            },
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Android: Clean Project",
+            "type": "shell",
+            "command": "./gradlew clean",
+            "options": {
+                "cwd": "${workspaceFolder}/android"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "ADB: List Devices",
+            "type": "shell",
+            "command": "adb devices",
+            "problemMatcher": []
+        },
+        {
+            "label": "ADB: Logcat",
+            "type": "shell",
+            "command": "adb logcat",
+            "problemMatcher": []
+        }
+    ]
+}
